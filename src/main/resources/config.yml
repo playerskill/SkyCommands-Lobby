@@ -20,7 +20,7 @@ commands:
     permission: "skycommands.rep"                # право доступа
     # permission-required: "%prefix% &cРепорты доступны только Помощникам!"
     block-command: "/reports punish %player% %time%"    # первая команда при block
-    block-command-2: "/lp user %player% permission settemp marker.report.deny true %time%s replace" # вторая команда при block
+    block-command-2: "lp user %player% permission settemp marker.report.deny true %time%s replace" # вторая команда при block
     unblock-command: "/reports stopcooldown %player%"   # первая команда при unblock
     unblock-command-2: "/lp user %player% permission unsettemp marker.report.deny" # вторая команда при unblock
     invalid-usage: |
